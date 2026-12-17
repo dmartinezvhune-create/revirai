@@ -1,4 +1,480 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta http-equiv="refresh" content="0; url=cuestionario.html"><title>Closer Search</title></head><body style="background:#060606"><a href="cuestionario.html" style="color:#C9A84C">Abrir diagnóstico</a>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Proyecto Marco · REVIRAI</title>
+<meta name="claude:search" content="Proyecto Marco de REVIRAI preparado por Closer Search, una web oscura en negro y oro con navegación fija, secciones desplegables y una guía de apertura para setters con pestañas. Recoge los seis grupos del ecosistema inmobiliario, el cliente ideal, los criterios de una reunión válida, las líneas rojas, el embudo del piloto y el plan de arranque. Es un informe operativo y manual de prospección B2B.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070707;--bg2:#0d0d0c;--card:#121211;--line:#2a2620;--gold:#c9a84c;--gold2:#e3c97a;--ink:#ece6d8;--mut:#a39d90}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+p,li,dd{text-align:justify;hyphens:none;-webkit-hyphens:none}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .5em;color:var(--ink)}
+.cin{font-family:Cinzel,serif;letter-spacing:.06em}.g{color:var(--gold)}a{color:var(--gold2)}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.pend{display:inline-block;border:1px dashed var(--gold);color:var(--gold2);font-size:13px;padding:1px 8px;border-radius:20px;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:60}
+nav{position:sticky;top:0;z-index:50;background:rgba(7,7,7,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:62px}
+nav .brand{display:flex;align-items:center;gap:10px;font-family:Cinzel,serif;font-size:15px;white-space:nowrap;text-decoration:none;color:var(--ink)}
+nav .brand b{color:var(--gold);font-weight:500}
+nav .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav .links a{flex:none;color:var(--mut);text-decoration:none;font-size:13.5px;padding:8px 10px;border-radius:6px}
+nav .links a:hover,nav .links a.on{color:var(--gold2);background:#16140f}
+@media(max-width:760px){nav .brand span{display:none}}
+</style>
+<div id="bar"></div>
+<nav><div class="wrap">
+<a class="brand" href="#inicio"><svg width="26" height="26" viewBox="0 0 100 100"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="none" stroke="#c9a84c" stroke-width="6"/><path d="M31 51l13 13 26-28" fill="none" stroke="#c9a84c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CLOSER <b>SEARCH</b></span></a>
+<div class="links" id="links">
+<a href="#resumen">Resumen</a><a href="#revirai">REVIRAI</a><a href="#oferta">La oferta</a><a href="#grupos">Los seis grupos</a><a href="#cliente">Cliente ideal</a><a href="#canales">Canales</a><a href="#setter">El setter</a><a href="#guia">Guía</a><a href="#piloto">Dimensión</a><a href="#arranque">Arranque</a>
+</div></div></nav>
+
+<style>
+.hero{position:relative;min-height:calc(100vh - 62px);display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 70% 40%,#1a160c 0%,#070707 62%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:60px}
+.hero .k{font-family:Cinzel,serif;color:var(--gold);font-size:14px;letter-spacing:.18em}
+.hero h1{font-size:clamp(44px,7vw,86px);margin:.2em 0 .25em}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p{font-size:19px;color:#cfc8b8;max-width:560px;text-align:left}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:14px;color:var(--mut)}
+.meta b{color:var(--ink);font-weight:500}
+.seal{width:min(400px,80vw);justify-self:center;filter:drop-shadow(0 0 40px rgba(201,168,76,.25))}
+.seal .ring{transform-origin:50% 50%;animation:spin 40s linear infinite}
+.seal .chk{stroke-dasharray:140;stroke-dashoffset:140;animation:draw 1.6s .4s ease forwards}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes draw{to{stroke-dashoffset:0}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.seal{width:220px;grid-row:1}}
+</style>
+<header class="hero" id="inicio"><div class="wrap">
+<div>
+<div class="k">PROYECTO MARCO · CS-RV-21C</div>
+<h1>REVIRAI<br><em>abre la conversación</em></h1>
+<p>El manual con el que dos setters abren y cualifican oportunidades en todo el ecosistema inmobiliario, desde la arquitectura hasta la inversión, y las llevan a una primera conversación con Marcos para ver si encaja El Termómetro.</p>
+<div class="meta"><span>Cliente <b>REVIRAI GESTION SL</b></span><span>Interlocutor <b>Marcos Castrillo</b></span><span>Preparado por <b>Closer Search</b></span><span>Versión <b>15 dic 2026</b></span></div>
+</div>
+<svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
+<g class="ring"><circle cx="100" cy="100" r="92" fill="none" stroke="#c9a84c" stroke-opacity=".35" stroke-dasharray="2 7"/></g>
+<polygon points="100,22 168,61 168,139 100,178 32,139 32,61" fill="#0c0b08" stroke="#c9a84c" stroke-width="3"/>
+<polygon points="100,38 154,69 154,131 100,162 46,131 46,69" fill="none" stroke="#c9a84c" stroke-opacity=".4"/>
+<path class="chk" d="M68 102l22 22 44-48" fill="none" stroke="#e3c97a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div></header>
+
+<style>
+section{padding:84px 0;border-top:1px solid var(--line)}
+section:nth-of-type(even){background:var(--bg2)}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
+.sh .n{font-family:Cinzel,serif;color:var(--gold);font-size:15px}
+.sh h2{font-size:clamp(32px,4.4vw,50px);margin:0}
+.lead{font-size:18.5px;color:#d6cfbf;max-width:820px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:34px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.kpi b{display:block;font-family:"Cormorant Garamond",serif;font-size:44px;line-height:1;color:var(--gold2);font-weight:600}
+.kpi span{font-size:14px;color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.box h3{font-size:26px}
+.box ul{padding-left:20px;margin:.4em 0}.box li{margin:.35em 0}
+</style>
+<section id="resumen"><div class="wrap">
+<div class="sh"><span class="n">01</span><h2>Resumen</h2></div>
+<p class="lead">REVIRAI mejora procesos operativos de empresas del sector inmobiliario con inteligencia artificial, sobre las herramientas que ya usan. La venta empieza siempre igual, con un problema concreto y una conversación con Marcos. Este Proyecto Marco ordena cómo llegar a esa conversación en seis grupos del ecosistema, con dos setters que sepan adaptar cada llamada al subsector que tienen delante.</p>
+<div class="kpis">
+<div class="kpi"><b>6</b><span>grupos del ecosistema inmobiliario a trabajar</span></div>
+<div class="kpi"><b>2</b><span>setters en turnos de cinco horas, mañana y tarde</span></div>
+<div class="kpi"><b>1</b><span>objetivo por contacto, la conversación de encaje con Marcos</span></div>
+<div class="kpi"><b>≤ 2</b><span>diagnósticos completos por semana según la agenda de Marcos</span></div>
+<div class="kpi"><b>Madrid</b><span>primer lote de empresas, después el resto de España</span></div>
+</div>
+<div class="two">
+<div class="box"><h3>Qué hace el equipo</h3><ul><li>Abre conversaciones con empresas operativas del ecosistema.</li><li>Detecta un problema reciente y repetible que cueste horas, retrase entregas o haga perder clientes.</li><li>Cualifica sin presión y agenda la conversación breve con Marcos.</li><li>Deja cada contacto registrado en el CRM de REVIRAI con su siguiente paso.</li></ul></div>
+<div class="box"><h3>Qué no hace</h3><ul><li>No vende, no da precios y no negocia condiciones. El diagnóstico, la propuesta y el cierre son de Marcos.</li><li>No promete ahorros, plazos, ventas, financiación ni integraciones.</li><li>No pide expedientes, documentos ni accesos durante la prospección.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:26px 0}
+.person{border-left:2px solid var(--gold);padding:6px 0 6px 18px}
+.person b{font-family:"Cormorant Garamond",serif;font-size:24px;display:block}
+.person i{color:var(--gold2);font-style:normal;font-size:14px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.case h3{font-size:26px;margin-bottom:.2em}.case .t{font-size:13px;color:var(--gold);font-family:Cinzel,serif;letter-spacing:.08em}
+.note{margin-top:18px;font-size:14.5px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}
+</style>
+<section id="revirai"><div class="wrap">
+<div class="sh"><span class="n">02</span><h2>REVIRAI hoy</h2></div>
+<p class="lead">Una empresa pequeña con experiencia en varios eslabones del sector. No vende software ni agentes de catálogo. Se sienta con la empresa, entiende cómo trabaja y la acompaña a automatizar lo que de verdad le quita tiempo, sobre las herramientas que ya usa. Es lo que en Estados Unidos se conoce como implantación de IA dentro de la empresa, la figura que une el perfil técnico y el de negocio.</p>
+<div class="team">
+<div class="person"><b>Marcos Castrillo</b><i>Cofundador y CEO</i><p>Lidera la conversación comercial, el diagnóstico y el cierre, y desde este año también la parte tecnológica. Lleva 22 años en ventas. Fue Sales Manager en Hipoges, donde gestionaba más de 40 inmobiliarias de toda España con más de 40 millones de euros en activos, y ha trabajado con Gescobro y El Corte Inglés. Es autor del libro <i style="color:inherit;font-size:inherit">Emociones en las ventas</i>. Es la persona con la que el setter agenda.</p></div>
+<div class="person"><b>Gabriel Quintana</b><i>Cofundador</i><p>Aporta el conocimiento operativo y más de veinte años en el sector, además de la red profesional sectorial.</p></div>
+<div class="person"><b>Responsable técnico</b><i>Por implantación</i><p>Se confirma con el alcance de cada proyecto.</p></div>
+</div>
+<h3 style="font-size:28px;margin-top:20px">Casos publicados en la web</h3>
+<div class="cases">
+<div class="case"><div class="t">GFIMA</div><h3>Atención fuera de horario</h3><p>Respuesta a consultas inmobiliarias fuera del horario de oficina, recogida de contactos y agenda de visitas.</p></div>
+<div class="case"><div class="t">AKRIS</div><h3>Carteras NPL</h3><p>Organización y priorización de expedientes de carteras de deuda con el siguiente paso siempre visible.</p></div>
+<div class="case"><div class="t">PLANFORM</div><h3>Formación y área comercial</h3><p>Gestión de cursos y del área comercial con IA en una empresa de formación de Valladolid. Es un caso fuera del sector inmobiliario.</p></div>
+</div>
+<h3 style="font-size:28px;margin-top:30px">En qué está trabajando REVIRAI</h3>
+<div class="cases">
+<div class="case"><div class="t">CARTERAS NPL</div><h3>Herramienta para préstamos no performantes</h3><p>Una solución propia para el mundo de los servicers y las carteras de deuda, el terreno que Marcos conoce desde Hipoges.</p></div>
+<div class="case"><div class="t">FORMACIÓN</div><h3>Pedagogía en la empresa</h3><p>Una línea formativa práctica, con posibilidad de créditos FUNDAE, para acercar la IA a empresas que todavía van muy por detrás de lo que ya es posible.</p></div>
+<div class="case"><div class="t">POSICIONAMIENTO</div><h3>Acompañar, no vender software</h3><p>El mensaje no es «te hacemos un programa», es «miramos cómo trabajas y automatizamos lo que te quita tiempo».</p></div>
+</div>
+<p class="note">La web no publica cifras de impacto de estos casos. Antes de usarlos en la prospección, REVIRAI revisará sus resultados y la autorización de cada cliente. Hasta entonces el setter puede describir qué se hizo, nunca qué se consiguió. Facturación media, clientes activos y volumen de solicitudes <span class="pend">pendiente de REVIRAI</span></p>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:34px 0;counter-reset:f}
+.st{position:relative;padding:22px 18px 18px;border-top:2px solid var(--gold);background:var(--card);margin-right:6px}
+.st::before{counter-increment:f;content:counter(f);position:absolute;top:-15px;left:14px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#000;font:700 14px/28px "DM Sans";text-align:center}
+.st b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;margin:6px 0 4px}
+.st p{font-size:14.5px;margin:0;text-align:left;color:#cfc8b8}
+.st .who{font-size:12px;color:var(--gold2);margin-top:8px;display:block}
+.method{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 22px}
+.method span{font-family:Cinzel,serif;border:1px solid var(--gold);color:var(--gold2);padding:6px 16px;border-radius:30px;font-size:14px}
+</style>
+<section id="oferta"><div class="wrap">
+<div class="sh"><span class="n">03</span><h2>La oferta y El Termómetro</h2></div>
+<p class="lead">El método publicado de REVIRAI tiene cuatro verbos. El setter no explica la implantación, explica la puerta de entrada, que es un diagnóstico gratuito que el cliente se queda aunque no contrate nada.</p>
+<div class="method"><span>Observar</span><span>Medir</span><span>Probar</span><span>Acompañar</span></div>
+<div class="flow">
+<div class="st"><b>Contacto</b><p>El setter detecta un problema operativo y cualifica.</p><span class="who">Setter</span></div>
+<div class="st"><b>Conversación breve</b><p>Marcos valora el encaje con El Termómetro.</p><span class="who">Marcos</span></div>
+<div class="st"><b>Dos entrevistas</b><p>Dos sesiones de una hora con quien conoce el proceso y revisión de casos descritos o anonimizados.</p><span class="who">REVIRAI</span></div>
+<div class="st"><b>Informe</b><p>Revisado por una persona. Cómo trabajan, dónde se pierden horas o clientes, qué conviene priorizar y cuánto podría costar.</p><span class="who">REVIRAI</span></div>
+<div class="st"><b>Propuesta</b><p>Alcance, precio cerrado, plazos y criterios de aceptación por escrito.</p><span class="who">Marcos</span></div>
+<div class="st"><b>Implantación</b><p>Por fases, unas cuatro semanas como referencia, y comparación con la medida inicial.</p><span class="who">REVIRAI</span></div>
+</div>
+<div class="two">
+<div class="box"><h3>Lo que el setter puede decir del Termómetro</h3><ul><li>Es gratuito y sin compromiso, y el informe es del cliente.</li><li>Lo revisa una persona, no es un test automático.</li><li>Puede recomendar aprovechar mejor lo que ya usan o esperar antes de implantar nada.</li><li>Pide poco esfuerzo, una conversación breve y, si encaja, dos entrevistas de una hora.</li></ul></div>
+<div class="box"><h3>Lo que queda fuera de la llamada del setter</h3><ul><li>Precio de la implantación, que es cerrado y escrito por proyecto.</li><li>Acompañamiento mensual, que es opcional y se cotiza aparte.</li><li>Plazos, integraciones concretas y resultados esperados.</li></ul><p style="font-size:14.5px;color:var(--mut)">Si preguntan, la respuesta es que todo eso sale del diagnóstico y lo presenta Marcos por escrito.</p></div>
+</div>
+</div></section>
+
+<style>
+details.grp{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow:hidden}
+details.grp>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 22px;min-height:44px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary .ic{width:46px;height:46px;border:1px solid var(--gold);border-radius:10px;display:grid;place-items:center}
+details.grp>summary h3{font-size:28px;margin:0}
+details.grp>summary small{display:block;color:var(--mut);font-size:14px;font-family:"DM Sans"}
+details.grp>summary .pl{color:var(--gold);font-size:26px;transition:transform .2s}
+details.grp[open]>summary .pl{transform:rotate(45deg)}
+.gb{padding:0 22px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;border-top:1px solid var(--line);padding-top:20px}
+.gb h4{font-family:Cinzel,serif;color:var(--gold);font-size:13px;letter-spacing:.1em;margin:0 0 6px;font-weight:500}
+.gb ul{padding-left:18px;margin:0}.gb li{margin:.3em 0;font-size:15px}
+.q{font-family:"Cormorant Garamond",serif;font-size:21px;font-style:italic;color:var(--gold2);line-height:1.3}
+</style>
+<section id="grupos"><div class="wrap">
+<div class="sh"><span class="n">04</span><h2>Los seis grupos</h2></div>
+<p class="lead">Son los grupos publicados por REVIRAI. Cada uno tiene su vocabulario y sus problemas, y el setter tiene que sonar a alguien que los entiende. Abre cada grupo para ver a quién llamar, qué problema buscar, con qué pregunta abrir y qué señales indican que hay caso. Los problemas de partida son los casos de uso que recoge la web de REVIRAI.</p>
+<div id="grupos-list"></div>
+</div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.yes li::marker{color:var(--gold)}.no li::marker{content:"✕  ";color:#b5654d}
+.check{list-style:none;padding:0}.check li{padding-left:30px;position:relative;margin:.55em 0}
+.check li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:1.5px solid var(--gold);border-radius:4px}
+</style>
+<section id="cliente"><div class="wrap">
+<div class="sh"><span class="n">05</span><h2>Cliente ideal y a quién no llamar</h2></div>
+<p class="lead">La empresa ideal es una empresa operativa del ecosistema con un problema que se repite y que le cuesta tiempo, entregas u oportunidades. Para que haya diagnóstico tienen que poder participar alguien que conozca el proceso y alguien que pueda decidir.</p>
+<div class="cols">
+<div class="box yes"><h3>Prioridad</h3><ul><li>Problema claro y reciente, que se repite cada semana o cada mes.</li><li>Acceso al responsable del proceso y a quien decide.</li><li>Capacidad de actuar en los próximos meses.</li><li>Empresas de Madrid en el primer lote, cualquiera de los seis grupos.</li><li>Registrar tamaño aproximado y herramientas que usan para adaptar la conversación.</li></ul></div>
+<div class="box no"><h3>Fuera</h3><ul><li>Particulares.</li><li>Empresas sin un proceso concreto que mejorar o sin un responsable accesible.</li><li>Duplicados, clientes actuales y oportunidades que REVIRAI ya sigue.</li><li>Contactos que se hayan opuesto o pedido la baja.</li></ul></div>
+<div class="box"><h3>Se revisa aparte</h3><ul><li>Quien pide ventas garantizadas.</li><li>Quien pide integraciones que todavía no se han comprobado.</li></ul><p style="font-size:14.5px;color:var(--mut)">No se descartan en la llamada. Se registran con nota y Marcos decide si merece la conversación.</p></div>
+</div>
+</div></section>
+
+<style>
+.chan{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:26px 0}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.ch b{font-family:"Cormorant Garamond",serif;font-size:23px;display:block}
+.ch em{font-style:normal;font-size:12.5px;color:var(--gold2);font-family:Cinzel,serif;letter-spacing:.08em}
+.ch p{font-size:14.5px;margin:.4em 0 0;text-align:left}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Cinzel,serif;color:var(--gold);font-weight:500;font-size:13px;letter-spacing:.08em}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--gold);font-size:12px}}
+</style>
+<section id="canales"><div class="wrap">
+<div class="sh"><span class="n">06</span><h2>Canales, fuentes y registro</h2></div>
+<p class="lead">Hoy los clientes llegan por el formulario de diagnóstico, WhatsApp, correo y teléfono, y el autodiagnóstico de la web orienta sin pedir correo. El piloto añade la prospección activa del equipo, con LinkedIn como canal principal, y las presentaciones a través de la red profesional cuando haya un caso pertinente. La normativa de protección de datos limita mucho el correo y la llamada en frío, por eso el equipo prioriza los canales donde el contacto responde primero.</p>
+<div class="chan">
+<div class="ch" style="border-color:var(--gold)"><em>ENTRADA PRINCIPAL</em><b>LinkedIn</b><p>Búsquedas con Sales Navigator por grupo y zona, interacción en las publicaciones del responsable antes de pedir contacto, nota de conexión breve y conversación por mensaje. Es el canal que permite llegar de tú a tú al dueño o al gerente sin pelearse con la recepción.</p></div>
+<div class="ch"><em>ENTRADA</em><b>Presentaciones</b><p>Introducciones de la red sectorial de Gabriel y Marcos cuando hay un caso concreto. Es el canal con más confianza de partida.</p></div>
+<div class="ch"><em>ENTRADA</em><b>Teléfono</b><p>Solo por los canales aprobados por REVIRAI y tras la revisión legal, a empresas del primer lote preparado con fuentes autorizadas. Lo más natural es llamar a quien ya ha respondido en LinkedIn.</p></div>
+<div class="ch"><em>ENTRADA</em><b>Visitas concertadas</b><p>Solo cuando aportan valor real, por ejemplo una oficina con varias personas implicadas en el proceso.</p></div>
+<div class="ch"><em>SEGUIMIENTO</em><b>Correo y WhatsApp</b><p>Para seguir una conversación ya abierta y permitida, nunca como primer impacto masivo.</p></div>
+</div>
+<div class="two">
+<div class="box"><h3>El primer lote</h3><ul><li>Se prepara con fuentes autorizadas.</li><li>Se deduplica y se cruza con clientes y oportunidades en seguimiento.</li><li>Se quitan los contactos ya trabajados u opuestos.</li><li>Tamaño de la red sectorial utilizable <span class="pend">por verificar</span></li></ul></div>
+<div class="box"><h3>Cómo se mide el origen</h3><p>Se cuentan solicitudes únicas por mes y se separan por formulario, WhatsApp, teléfono, correo, introducción de la red y prospección del equipo. El autodiagnóstico anónimo se mide aparte.</p></div>
+</div>
+<h3 style="font-size:28px;margin:34px 0 10px">Ficha mínima en el CRM de REVIRAI</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Campo</th><th>Qué se registra</th><th>Ejemplo de redacción</th></tr></thead><tbody id="crm"></tbody></table></div>
+<p class="note">Permisos de acceso al CRM y procedimiento de traspaso a Marcos <span class="pend">acordar antes de empezar</span></p>
+</div></section>
+
+<style>
+.gate{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:24px 0}
+.gate div{border:1px solid var(--gold);border-radius:12px;padding:18px;background:linear-gradient(180deg,#16130b,#0e0d0a)}
+.gate b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--gold2)}
+.gate p{font-size:14px;margin:.3em 0 0;text-align:left}
+.red{border:1px solid #6a3a2c;background:#140c09;border-radius:12px;padding:24px}
+.red h3{color:#e6a58e}.red li::marker{color:#e6a58e}
+</style>
+<section id="setter"><div class="wrap">
+<div class="sh"><span class="n">07</span><h2>El papel del setter</h2></div>
+<p class="lead">Cada contacto tiene un único objetivo, cualificar y agendar con Marcos la conversación breve de encaje para El Termómetro. Si hay caso, REVIRAI acuerda después las dos entrevistas del diagnóstico.</p>
+<h3 style="font-size:28px">Una reunión vale cuando cumple las cuatro</h3>
+<div class="gate">
+<div><b>Subsector</b><p>Identificado dentro de uno de los seis grupos.</p></div>
+<div><b>Problema</b><p>Operativo, reciente y que se repite.</p></div>
+<div><b>Impacto</b><p>Frecuencia o coste aproximado, aunque sea una estimación del propio contacto.</p></div>
+<div><b>Responsable</b><p>Una persona que conoce el proceso y puede asistir.</p></div>
+</div>
+<div class="two">
+<div class="box"><h3>Además se recoge</h3><ul class="check"><li>Herramienta o programa que usan hoy.</li><li>Quién decide y quién acudirá a la conversación.</li><li>Próximo paso acordado y fecha.</li><li>Presupuesto, solo si lo mencionan, como contexto.</li></ul></div>
+<div class="box"><h3>Agenda</h3><ul><li>Solo se usan los huecos que confirma Marcos.</li><li>Las conversaciones breves y las entrevistas completas se reservan por separado.</li><li>Hasta dos diagnósticos completos por semana.</li><li>Huecos fijos de Marcos para conversaciones breves <span class="pend">pendiente</span></li></ul></div>
+</div>
+<div class="box" style="margin-top:22px;border-color:var(--gold)"><h3>Cómo se habla en este sector</h3>
+<p>El inmobiliario es un sector duro, rápido y de dinero, más aún en Madrid. Muchos dueños tienen entre 50 y 60 años, se han hecho a sí mismos, han pasado crisis muy fuertes y saben ganar dinero. Huelen a kilómetros un guion aprendido.</p>
+<ul>
+<li>Directo y breve. Nada de rodeos ni de cortesías de manual.</li>
+<li>Nunca preguntar «¿qué te duele?» ni «¿cuál es tu mayor problema?». La respuesta será «no tengo pisos» y la conversación habrá terminado.</li>
+<li>Preguntar por procesos concretos y por cómo se puede ayudar. Qué tarea se repite, quién la hace, cuánto tiempo se lleva.</li>
+<li>Respeto por su experiencia. El setter no enseña el negocio, pregunta y escucha. Lo que aporta es conocer a las personas y saber de qué habla.</li>
+<li>En inmobiliarias, recordar que todos los clientes son infieles. Visitan cuatro agencias a la vez, y por eso responder antes y mejor tiene valor.</li>
+</ul></div>
+<div class="red" style="margin-top:22px"><h3>Líneas rojas</h3><ul>
+<li>Presentarse siempre como colaborador comercial de REVIRAI y explicar con claridad el alcance de la llamada.</li>
+<li>Respetar cada negativa y cada baja, y registrarla en el momento.</li>
+<li>El cierre, el precio y las condiciones son de Marcos.</li>
+<li>Nada de promesas de ahorro, ventas, financiación, firma, plazos o integraciones.</li>
+<li>Información mínima y casos descritos. Nunca pedir expedientes, documentos ni accesos durante la prospección.</li>
+</ul></div>
+</div></section>
+
+<style>
+.win{border:1px solid var(--gold);border-radius:14px;overflow:hidden;background:#0b0a08;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.wt{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#14120d;border-bottom:1px solid var(--line)}
+.wt i{width:11px;height:11px;border-radius:50%;background:#3a352a}.wt span{margin-left:10px;font-size:13px;color:var(--mut)}
+.tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:thin}
+.tabs button{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);font:500 14px "DM Sans";padding:14px 16px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{color:var(--gold2);border-color:var(--gold)}
+.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.pane{padding:26px;display:none}.pane.on{display:block}
+.say{border-left:2px solid var(--gold);background:#12100b;padding:14px 18px;margin:12px 0;border-radius:0 8px 8px 0}
+.say small{display:block;font-family:Cinzel,serif;color:var(--gold);font-size:11.5px;letter-spacing:.12em;margin-bottom:4px}
+.say p{margin:0;font-size:16px}
+.tip{font-size:14.5px;color:var(--mut)}
+.obj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:0;border:1px solid var(--line);border-radius:10px;margin:10px 0;overflow:hidden}
+.obj>div{padding:14px 16px}.obj>div:first-child{background:#15130e;font-family:"Cormorant Garamond",serif;font-size:20px;font-style:italic;color:var(--gold2)}
+@media(max-width:640px){.obj{grid-template-columns:1fr}}
+.copy{float:right;background:none;border:1px solid var(--line);color:var(--mut);border-radius:6px;font-size:12px;padding:4px 10px;cursor:pointer;min-height:30px}
+.copy:hover{color:var(--gold2);border-color:var(--gold)}
+.sub{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.sub button{background:#15130e;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:8px 14px;font:14px "DM Sans";cursor:pointer;min-height:40px}
+.sub button[aria-pressed=true]{border-color:var(--gold);color:var(--gold2)}
+</style>
+<section id="guia"><div class="wrap">
+<div class="sh"><span class="n">08</span><h2>Guía de apertura del setter</h2></div>
+<p class="lead">La guía que usará el equipo en LinkedIn y en cada llamada, del primer contacto a la ficha en el CRM. El tono es directo y profesional, de tú, con preguntas concretas sobre procesos y sin presión. Es una guía de apoyo. Al principio el setter se agarra a ella y, cuando ha interiorizado los conceptos, habla con sus propias palabras. El texto entre corchetes se sustituye antes de hablar.</p>
+<div class="win">
+<div class="wt"><i></i><i></i><i></i><span>Guía de apertura · REVIRAI</span></div>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="panes"></div>
+</div>
+</div></section>
+
+<style>
+.fun{margin:28px 0}
+.fr{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:16px;align-items:center;margin:8px 0}
+.fr span{font-size:14.5px;text-align:right;color:#d6cfbf}
+.fr div{height:34px;border-radius:4px;background:linear-gradient(90deg,#8a6f2c,var(--gold));display:flex;align-items:center;padding-left:12px;font-size:13px;color:#120f06;font-weight:700}
+@media(max-width:600px){.fr{grid-template-columns:1fr;gap:4px}.fr span{text-align:left}}
+.fr div{min-width:fit-content;white-space:nowrap;padding-right:10px}
+.dim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:26px;margin-top:26px}
+@media(max-width:860px){.dim{grid-template-columns:1fr}}
+.dl,.dr{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.dl h3,.dr h3{font-size:26px}
+.hp{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:4px 12px;align-items:center;margin:12px 0}
+.hp label{font-size:14px;color:#d6cfbf}
+.hp output{font-weight:700;color:var(--gold2);text-align:right;font-size:15px}
+.hp input{grid-column:1/-1;width:100%;accent-color:#c9a84c;height:28px}
+.alert{border-radius:10px;padding:14px 16px;margin-top:14px;font-size:15px}
+.alert.over{border:1px solid #8a4a36;background:#170d0a}.alert.ok{border:1px solid var(--gold);background:#141108}
+.alert b{color:var(--gold2)}.alert.over b{color:#e6a58e}
+</style>
+<section id="piloto"><div class="wrap">
+<div class="sh"><span class="n">09</span><h2>Dimensión del proyecto y piloto</h2></div>
+<p class="lead">El tamaño del equipo no lo marca cuántas llamadas se pueden hacer, sino cuántos clientes puede atender REVIRAI. Hoy son hasta dos diagnósticos completos por semana y, al principio, una implantación acotada antes de comprometer más entregas. Por eso el proyecto se dimensiona al revés, desde la capacidad de Marcos hacia la actividad del equipo.</p>
+<div class="dim">
+<div class="dl">
+<h3>Hipótesis</h3>
+<p class="tip">Son hipótesis de planificación habituales en prospección B2B. No son datos de REVIRAI y se sustituyen por las tasas reales a las tres o cuatro semanas de piloto.</p>
+<div id="hyp"></div>
+</div>
+<div class="dr">
+<h3>Por semana</h3>
+<div class="fun" id="fun"></div>
+<div id="cap"></div>
+</div>
+</div>
+<div class="kpis" id="dimk"></div>
+<div class="two" style="margin-top:20px">
+<div class="box"><h3>Indicadores semanales</h3><ul><li>Contactos trabajados por setter y por grupo.</li><li>Conversaciones útiles y reuniones válidas agendadas.</li><li>Asistencia a la conversación breve con Marcos.</li><li>Diagnósticos iniciados y entregados.</li><li>Propuestas, aceptaciones y cobros, por origen y subsector.</li><li>Implantaciones que contratan el acompañamiento y por qué.</li></ul></div>
+<div class="box"><h3>Cómo se usa el tiempo del equipo</h3><ul><li>Primeras semanas con más peso en LinkedIn, para construir red y calentar contactos en los seis grupos.</li><li>La agenda de Marcos manda. Cuando sus huecos están llenos, el equipo pasa a seguimiento y a preparar la semana siguiente, no a agendar más.</li><li>Cada turno reparte su jornada entre contactos nuevos, seguimiento y registro en el CRM.</li><li>Si se confirma más capacidad de diagnóstico o de entrega, se sube el ritmo.</li></ul></div>
+<div class="box"><h3>Revisión con Marcos</h3><ul><li>Una revisión semanal corta con los números y las objeciones oídas.</li><li>Las objeciones reales sustituyen a las previstas en la guía.</li><li>Lo que se aprende en las llamadas vuelve a REVIRAI para ajustar el mensaje, la web y la cualificación.</li><li>Capacidad real de entrega revisada antes de abrir más agenda.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.tl{position:relative;margin:30px 0;padding-left:30px;border-left:1px solid var(--gold)}
+.tl div{position:relative;margin-bottom:22px}
+.tl div::before{content:"";position:absolute;left:-36px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #1b170c}
+.tl b{font-family:"Cormorant Garamond",serif;font-size:23px;display:block}
+.tl em{font-style:normal;color:var(--gold2);font-size:13.5px}
+.tl p{margin:.2em 0 0;max-width:760px}
+.pendl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:14px}
+.pendl div{background:var(--card);border:1px dashed var(--gold);border-radius:10px;padding:14px 16px;font-size:15px}
+.pendl b{display:block;color:var(--gold2);font-weight:500}
+footer{padding:70px 0 90px;text-align:center;border-top:1px solid var(--line)}
+footer .sig{font-family:"Cormorant Garamond",serif;font-size:30px;font-style:italic;color:var(--gold2)}
+footer p{text-align:center;color:var(--mut);font-size:14px;margin:.3em 0}
+</style>
+<section id="arranque"><div class="wrap">
+<div class="sh"><span class="n">10</span><h2>Cómo arrancamos</h2></div>
+<p class="lead">El equipo se prepara cuanto antes y se activa cuando estén revisados el contrato, validados los candidatos y confirmados la agenda, los canales y el registro en el CRM.</p>
+<div class="tl">
+<div><em>Semana del 15 de diciembre</em><b>Contrato y Proyecto Marco</b><p>Revisión de las condiciones y del contrato. Validación de este Proyecto Marco por Marcos.</p></div>
+<div><em>Del 15 al 21 de diciembre</em><b>Selección de candidatos</b><p>Closer Search propone setters con encaje de 8 sobre 10 o superior, con experiencia en prospección B2B y venta consultiva, preferiblemente en inmobiliario o tecnología para pymes, con soltura en LinkedIn y con este Proyecto Marco estudiado. Personas de confianza, con hambre pero no hambrientas, que piensen a medio plazo y sepan tratar de tú a tú con propietarios que llevan décadas en el sector.</p></div>
+<div><em>22 o 23 de diciembre por la tarde, o principios de enero</em><b>Entrevistas finales con Marcos</b><p>La decisión final es de Marcos.</p></div>
+<div><em>Primera semana de enero</em><b>Preparación</b><p>Formación en el Proyecto Marco y en la guía, accesos al CRM, huecos de agenda, lote de Madrid listo y deduplicado.</p></div>
+<div><em>Primera quincena de enero</em><b>Activación</b><p>Turno de mañana y turno de tarde, con revisión semanal de números y objeciones.</p></div>
+</div>
+<h3 style="font-size:28px;margin-top:10px">Lo que necesitamos de REVIRAI para activar</h3>
+<div class="pendl">
+<div><b>Firmante del contrato</b>Nombre y apellidos de quien firma.</div>
+<div><b>Datos internos</b>Facturación media, clientes activos, solicitudes al mes y tasa de contratación.</div>
+<div><b>Precios de referencia</b>Puesta en marcha media y acompañamiento mensual, solo para uso interno.</div>
+<div><b>Casos autorizados</b>Qué casos y qué resultados se pueden contar en las llamadas.</div>
+<div><b>Agenda de Marcos</b>Huecos fijos para conversaciones breves y para entrevistas.</div>
+<div><b>CRM</b>Herramienta, permisos y procedimiento de traspaso.</div>
+<div><b>Primer lote</b>Fuentes autorizadas y lista de exclusión de clientes y oportunidades en seguimiento.</div>
+<div><b>Turnos exactos</b>Horas de mañana y de tarde y cobertura.</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<svg width="54" height="54" viewBox="0 0 100 100"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="none" stroke="#c9a84c" stroke-width="5"/><path d="M31 51l13 13 26-28" fill="none" stroke="#c9a84c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="sig">David Martínez-Bayer</div>
+<p>CEO y Fundador de Closer Search</p>
+<p><a href="https://www.closersearch.com">www.closersearch.com</a> · david@closersearch.com</p>
+<p style="margin-top:18px;font-size:12.5px">Documento de trabajo para REVIRAI y Closer Search. Fuentes, diagnóstico de REVIRAI del 14 dic 2026 y su web pública. Uso confidencial.</p>
+</div></footer>
+
+<script>
+{
+const G=[
+{n:"Proyectar y construir",w:"Arquitectos, aparejadores, ingenierías, constructoras y promotoras",ic:"M10 34h28M14 34V18l10-6 10 6v16M20 34v-8h8v8",
+ p:["Incidencias de posventa que llegan por varios canales y se pierden","Documentos de obra dispersos, versiones que no cuadran","Seguimiento de cambios y avisos entre obra, oficina y cliente"],
+ q:"¿Cómo os llegan hoy las incidencias de posventa y quién se encarga de que ninguna se quede sin respuesta?",
+ s:["Varias promociones u obras a la vez","Quejas de clientes por tiempos de respuesta","Alguien dedica horas a buscar documentos o versiones"]},
+{n:"Reformar",w:"Reformistas, interioristas e instaladores",ic:"M12 36l14-14M22 12l8 8-4 4-8-8zM30 20l6 6",
+ p:["Cambios pedidos por el cliente que no quedan registrados","Presupuestos y certificaciones que no reflejan lo hecho","Coordinación de gremios y visitas"],
+ q:"Cuando un cliente pide un cambio a mitad de obra, ¿dónde queda apuntado y cómo llega al presupuesto final?",
+ s:["Discusiones al cerrar la obra por lo que se pidió","Varias obras simultáneas con el mismo equipo","El dueño hace de coordinador además de ejecutar"]},
+{n:"Vender y firmar",w:"Inmobiliarias, gestorías, despachos, notarías y tasadoras",ic:"M14 12h20v24H14zM18 18h12M18 23h12M18 28h7",
+ p:["Expedientes y documentos de firma que hay que perseguir","Consultas fuera de horario sin respuesta","Visitas y contactos que no se registran"],
+ q:"¿Cuánto tiempo os lleva reunir la documentación de una operación hasta que está lista para firma?",
+ s:["Operaciones que se retrasan por un papel","Consultas de noche o en fin de semana que se pierden","Varias personas pidiendo lo mismo al cliente"]},
+{n:"Alquilar",w:"Gestoras, pisos turísticos, residencias y coliving",ic:"M12 22l12-10 12 10v14H12zM21 36v-8h6v8",
+ p:["Liquidaciones de alquiler a propietarios","Incidencias de inquilinos y huéspedes","Altas, bajas y comunicaciones repetitivas"],
+ q:"A final de mes, ¿cómo preparáis las liquidaciones a los propietarios y cuánto os ocupa?",
+ s:["Muchas unidades gestionadas con poco equipo","Errores o retrasos en liquidaciones","Mensajes repetidos de inquilinos o huéspedes"]},
+{n:"Cuidar el edificio",w:"Administradores de fincas, mantenimiento, corredurías y peritos",ic:"M14 36V14h20v22M19 19h3M26 19h3M19 25h3M26 25h3M22 36v-5h4v5",
+ p:["Avisos de comunidades que entran por teléfono, WhatsApp y correo","Seguimiento de reparaciones y siniestros","Convocatorias, actas y comunicaciones a vecinos"],
+ q:"Cuando un vecino da un aviso, ¿cómo sabéis en qué punto está y quién lo tiene?",
+ s:["Muchas comunidades por gestor","Avisos repetidos porque nadie contesta","Siniestros abiertos sin siguiente paso claro"]},
+{n:"Invertir",w:"Servicers, fondos, inversores y patrimoniales",ic:"M12 34l8-8 6 5 10-12M30 19h6v6",
+ p:["Informes de carteras que se montan a mano","Expedientes que hay que priorizar","Información repartida en hojas y sistemas distintos"],
+ q:"Cuando tenéis que reportar el estado de una cartera, ¿de dónde sale la información y cuánto se tarda en montar el informe?",
+ s:["Carteras con muchos activos o expedientes","Informes periódicos a inversores o matrices","Decisiones que esperan a que alguien cruce datos"]}];
+const ic=d=>`<svg width="28" height="28" viewBox="0 0 48 48" fill="none" stroke="#c9a84c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+document.getElementById('grupos-list').innerHTML=G.map((g,i)=>`<details class="grp"${i?'':' open'}><summary><span class="ic">${ic(g.ic)}</span><span><h3>${g.n}</h3><small>${g.w}</small></span><span class="pl">+</span></summary><div class="gb"><div><h4>PROBLEMAS A BUSCAR</h4><ul>${g.p.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>PREGUNTA DE APERTURA</h4><p class="q">${g.q}</p></div><div><h4>SEÑALES DE QUE HAY CASO</h4><ul>${g.s.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></details>`).join('');
+
+const C=[["Empresa","Nombre comercial y razón social si se conoce","Administraciones Ejemplo"],["Subsector","Uno de los seis grupos y el tipo de empresa","Cuidar el edificio · administrador de fincas"],["Origen","Canal y fuente del contacto","Prospección telefónica · lote Madrid"],["Responsable","Nombre, cargo y si decide o no","Gerente, decide"],["Problema","En palabras del contacto, breve","Avisos de vecinos por tres canales, nadie sabe cuál está pendiente"],["Impacto","Frecuencia o coste aproximado","Unos treinta avisos a la semana"],["Herramienta","Programa o sistema que usan hoy","Programa de gestión de fincas y WhatsApp"],["Estado","Etapa del embudo","Reunión válida agendada"],["Siguiente acción","Qué, quién y cuándo","Conversación breve con Marcos el martes a las 17.00 h"]];
+document.getElementById('crm').innerHTML=C.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const say=(t,x)=>`<div class="say"><button class="copy" type="button">Copiar</button><small>${t}</small><p>${x}</p></div>`;
+const T=[
+["Preparación",`<p>Antes de cada llamada el setter dedica dos minutos a la empresa. Mira su web, identifica el grupo y elige la pregunta de apertura de ese grupo. Comprueba en el CRM que no sea cliente, que no esté en seguimiento y que no haya pedido la baja.</p><ul class="check"><li>Grupo y tipo de empresa identificados.</li><li>Nombre y cargo de la persona a la que se llama, si se conoce.</li><li>Una pista concreta del posible problema, por ejemplo número de promociones, comunidades o unidades gestionadas.</li><li>Huecos de Marcos de esa semana a mano.</li></ul>`],
+["LinkedIn",`<p>Antes de pedir contacto, el setter interactúa dos o tres veces con las publicaciones del responsable con comentarios que aporten algo. La nota de conexión no lleva enlaces y no vende. El primer mensaje llega solo cuando acepta.</p>`+say("Nota de conexión · máximo 200 caracteres","Hola, [Nombre]. He visto lo que compartes sobre [tema] y trabajo con empresas de [grupo] en Madrid. Me encantaría tenerte en mi red.")+say("Primer mensaje tras aceptar · máximo 315 caracteres","Gracias por aceptar, [Nombre]. Colaboro con REVIRAI, ayudamos a [tipo de empresa] a quitarse trabajo repetitivo con IA sobre los programas que ya usan. Te pregunto sin rodeos, ¿qué tarea os está comiendo más horas ahora mismo?")+say("Si responde con un proceso","Tiene sentido, es de lo que más vemos en [grupo]. ¿Lo hablamos diez minutos por teléfono esta semana? Te cuento cómo lo están resolviendo otros y tú me dices si encaja.")+say("Si dice que ahora no","Perfecto, [Nombre], gracias por decírmelo. Me quedo por aquí y si en algún momento os encaja, me escribes.")+`<p class="tip">Una negativa cierra el contacto. Nada de secuencias automáticas de mensajes ni de enlaces en el primer contacto.</p>`],
+["Apertura",say("Presentación","Hola, [Nombre]. Soy [Setter], colaboro con REVIRAI. Seré breve. Ayudamos a [tipo de empresa] a quitarse trabajo repetitivo con IA, sobre los programas que ya usan. ¿Tienes dos minutos?")+say("Si dice que sí","Te lo pregunto directamente. [Pregunta de apertura del grupo]")+say("Si viene de LinkedIn","Hola, [Nombre], soy [Setter], hablamos por LinkedIn. Me dijiste que [proceso] os lleva mucho tiempo. Quería entenderlo un poco mejor, ¿te pillo bien?")+say("Si no es buen momento","Claro. ¿Te llamo mañana a primera hora o por la tarde?")+`<p class="tip">Si la persona no es la adecuada, se pregunta quién lleva ese proceso y se registra el nombre. No se insiste.</p>`],
+["Descubrimiento",`<p>El objetivo es entender un proceso concreto con sus palabras, no buscar dolores. Se escucha más de lo que se habla y se anotan las frases literales para la ficha. Si el contacto se va a lo general, por ejemplo «lo que necesito son pisos», se reconoce y se vuelve al proceso del día a día.</p>`+say("Proceso","¿Cómo lo hacéis hoy, paso a paso? ¿Quién se encarga?")+say("Frecuencia","¿Cada cuánto os toca? ¿Es algo de todas las semanas?")+say("Tiempo","¿Cuántas horas se os van en eso a la semana, más o menos?")+say("Herramientas","¿Con qué programa lo lleváis? ¿Lo completáis a mano?")+say("Ayuda","Si os quitáramos eso de encima, ¿a qué dedicaríais ese tiempo?")+say("Decisión","Si mereciera la pena verlo con calma, ¿quién más tendría que estar?")],
+["Por subsector",`<div class="sub" id="subb"></div><div id="subt"></div>`],
+["Objeciones",`<p class="tip">Son las objeciones previstas por REVIRAI. Se contrastarán en el piloto y esta pestaña se actualizará con las reales. La respuesta siempre se apoya en un caso descrito, en lo poco que pide el diagnóstico y en que primero se revisa lo que el cliente ya usa.</p>`+[
+["Ya tenemos software","Perfecto, de hecho es lo habitual. REVIRAI trabaja sobre las herramientas que ya usáis. A veces la mejora está en aprovechar mejor lo que tenéis, y el diagnóstico puede recomendar justo eso."],
+["No hay tiempo","Lo entiendo, y precisamente por eso te llamo. La primera conversación es breve y, si encaja, son dos entrevistas de una hora. A cambio os quedáis un informe con dónde se os van las horas."],
+["¿Tendré que cambiar de programa?","No tiene por qué. Lo primero que se revisa es lo que ya usáis. Si algo conviene cambiar, lo verías por escrito en el informe y la decisión es vuestra."],
+["¿Cuánto cuesta?","El diagnóstico es gratuito y sin compromiso. Si después hay una mejora que tenga sentido, Marcos os presenta una propuesta con precio cerrado y por escrito. Yo no te puedo dar cifras porque dependen de lo que salga del diagnóstico."],
+["¿Qué pasa con los datos?","En esta fase no necesitamos ningún documento ni acceso. Se trabaja con casos descritos o anonimizados, y el tratamiento de datos se acuerda por escrito antes de tocar nada."],
+["Mándame información","Te la mando encantado. Para que no sea un folleto genérico, ¿me dices en una frase qué proceso os da más guerra? Así te envío lo que encaja y te propongo un hueco con Marcos."]
+].map(o=>`<div class="obj"><div>«${o[0]}»</div><div>${o[1]}</div></div>`).join('')],
+["Agendar",say("Resumen","Por lo que me cuentas, [problema con sus palabras], y os pasa [frecuencia]. Tiene pinta de que merece una conversación con Marcos, que es quien lleva los diagnósticos.")+say("Propuesta","Es una conversación breve para ver si encaja El Termómetro, el diagnóstico gratuito de REVIRAI. Te propongo [día] a las [hora] o [día] a las [hora]. ¿Cuál te va mejor?")+say("Quién acude","¿Vendrías tú solo o también [persona que decide]? Lo ideal es que esté quien conoce el proceso.")+say("Cierre de la llamada","Perfecto, te llega la invitación a [correo]. Si te surge algo, me escribes y lo movemos. Gracias, [Nombre].")+`<p class="tip">Solo se agenda si se cumplen las cuatro condiciones de la reunión válida. Si falta alguna, se registra como seguimiento con su siguiente paso.</p>`],
+["Seguimiento",say("WhatsApp tras la llamada","Hola, [Nombre], soy [Setter], de REVIRAI. Gracias por tu tiempo. Te confirmo la conversación con Marcos el [día] a las [hora]. Cualquier cambio me dices.")+say("Recordatorio el día antes","Hola, [Nombre]. Te recuerdo la conversación de mañana a las [hora] con Marcos. Aquí tienes el enlace [enlace].")+say("Correo a quien pidió información","Hola, [Nombre]. Como te comenté, REVIRAI mejora procesos como [problema] sobre las herramientas que ya usáis. El primer paso es El Termómetro, un diagnóstico gratuito revisado por una persona que os quedáis aunque no sigáis. Si te encaja, te propongo [día] a las [hora] para una conversación breve con Marcos.")+`<p class="tip">El seguimiento solo se hace por canales permitidos y a quien ya ha hablado con el equipo. Una negativa cierra el contacto.</p>`],
+["Ficha CRM",`<p>Al colgar, la ficha se completa en el momento con los campos de la sección 06. Plantilla para pegar en las notas.</p>`+say("Nota de la llamada","Subsector [grupo · tipo]. Origen [canal · fuente]. Responsable [nombre, cargo, decide sí o no]. Problema [frase literal]. Impacto [frecuencia o coste]. Herramienta [programa]. Estado [etapa]. Siguiente acción [qué, quién, cuándo].")]
+];
+document.getElementById('tabs').innerHTML=T.map((t,i)=>`<button role="tab" id="t${i}" aria-selected="${!i}" aria-controls="p${i}">${t[0]}</button>`).join('');
+document.getElementById('panes').innerHTML=T.map((t,i)=>`<div class="pane${i?'':' on'}" role="tabpanel" id="p${i}" aria-labelledby="t${i}">${t[1]}</div>`).join('');
+const tabs=[...document.querySelectorAll('#tabs button')];
+tabs.forEach((b,i)=>b.addEventListener('click',()=>{tabs.forEach((x,j)=>{x.setAttribute('aria-selected',i===j);document.getElementById('p'+j).classList.toggle('on',i===j)})}));
+
+const sb=document.getElementById('subb'),stx=document.getElementById('subt');
+sb.innerHTML=G.map((g,i)=>`<button type="button" aria-pressed="${!i}" data-i="${i}">${g.n}</button>`).join('');
+const showSub=i=>{const g=G[i];stx.innerHTML=say('Apertura para '+g.n.toLowerCase(),`Hola, [Nombre]. Soy [Setter], colaboro con REVIRAI. Trabajamos con ${g.w.toLowerCase()} en procesos que se comen horas. ${g.q}`)+`<h4 style="font-family:Cinzel,serif;color:var(--gold);font-size:13px;letter-spacing:.1em;margin:18px 0 6px">SEGUIR TIRANDO DEL HILO</h4><ul>${g.p.map(x=>`<li>¿Os pasa algo parecido con esto? ${x}.</li>`).join('')}</ul>`;[...sb.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+sb.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showSub(+b.dataset.i)});showSub(0);
+
+document.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;const t=b.parentElement.querySelector('p').textContent;try{navigator.clipboard.writeText(t).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500)}).catch(()=>{})}catch(x){}});
+
+const H=[["set","Setters",2,1,3,1,""],["hrs","Horas de prospección por setter y día",5,2,8,1," h"],["cph","Contactos trabajados por hora (LinkedIn y teléfono)",6,2,15,1,""],["u","Contactos que se convierten en conversación útil",20,5,50,1," %"],["r","Conversaciones útiles que acaban en reunión válida",25,5,60,1," %"],["a","Reuniones a las que el contacto asiste",80,40,100,5," %"],["d","Conversaciones breves que pasan a diagnóstico",50,10,90,5," %"],["p","Diagnósticos que acaban en propuesta",60,10,100,5," %"],["c","Propuestas aceptadas",40,10,90,5," %"],["capd","Capacidad de diagnósticos completos por semana",2,1,6,1,""],["capi","Capacidad de implantaciones al mes",1,1,6,1,""]];
+document.getElementById('hyp').innerHTML=H.map(h=>`<div class="hp"><label for="h_${h[0]}">${h[1]}</label><output id="o_${h[0]}">${h[2]}${h[6]}</output><input type="range" id="h_${h[0]}" min="${h[3]}" max="${h[4]}" step="${h[5]}" value="${h[2]}"></div>`).join('');
+const g=k=>+document.getElementById('h_'+k).value,n1=x=>x>=10?Math.round(x):Math.round(x*10)/10;
+const dim=()=>{H.forEach(h=>document.getElementById('o_'+h[0]).textContent=g(h[0])+h[6]);
+const ct=g('set')*g('hrs')*5*g('cph'),ut=ct*g('u')/100,rv=ut*g('r')/100,br=rv*g('a')/100,di=br*g('d')/100,pr=di*g('p')/100,ac=pr*g('c')/100;
+const cap=g('capd'),capi=g('capi');const diR=Math.min(di,cap),acM=diR*g('p')/100*g('c')/100*4.33;
+const rows=[["Contactos trabajados",ct],["Conversaciones útiles",ut],["Reuniones válidas",rv],["Conversaciones con Marcos",br],["Diagnósticos que pide el embudo",di],["Propuestas",pr],["Aceptaciones",ac]];
+document.getElementById('fun').innerHTML=rows.map(f=>`<div class="fr"><span>${f[0]}</span><div style="width:${Math.max(4,f[1]/ct*100)}%">${n1(f[1])}</div></div>`).join('');
+const need=Math.ceil(cap/(g('d')/100)/(g('a')/100)),needCt=Math.ceil(cap/(g('d')/100)/(g('a')/100)/(g('r')/100)/(g('u')/100)),hNeed=needCt/g('cph');
+let html='';
+if(di>cap*1.15)html+=`<div class="alert over"><b>Sobredimensionado.</b> El equipo generaría ${n1(di)} diagnósticos a la semana y Marcos puede atender ${cap}. Para llenar su agenda bastan unos ${needCt} contactos trabajados a la semana, unas ${n1(hNeed)} horas de prospección. El resto del tiempo conviene dedicarlo a calentar LinkedIn, al seguimiento y a abrir nuevos grupos, o ampliar la capacidad de diagnóstico.</div>`;
+else if(di<cap*0.85)html+=`<div class="alert over"><b>Se queda corto.</b> El equipo generaría ${n1(di)} diagnósticos a la semana y Marcos tiene capacidad para ${cap}. Haría falta más actividad o mejores tasas.</div>`;
+else html+=`<div class="alert ok"><b>Equilibrado.</b> La actividad del equipo llena la capacidad de diagnóstico de Marcos.</div>`;
+if(acM>capi*1.15)html+=`<div class="alert over"><b>Cuello de botella en la entrega.</b> Con la agenda llena saldrían unas ${n1(acM)} implantaciones al mes y la capacidad inicial es de ${capi}. Antes de acelerar hay que confirmar cuántas implantaciones puede asumir REVIRAI en paralelo.</div>`;
+document.getElementById('cap').innerHTML=html;
+document.getElementById('dimk').innerHTML=[[g('set')*g('hrs')*5+' h','de prospección a la semana entre los dos turnos'],[need,'reuniones válidas a la semana para llenar la agenda de Marcos'],[needCt,'contactos trabajados a la semana que bastan para conseguirlas'],[n1(acM),'implantaciones al mes con la agenda de diagnóstico llena']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')};
+document.getElementById('hyp').addEventListener('input',dim);dim();
+
+const bar=document.getElementById('bar'),links=[...document.querySelectorAll('#links a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const onScroll=()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';let k=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
 <!-- CS-PROTECT -->
 <style id="cs-protect">
 html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
@@ -21,4 +497,5 @@ img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
 })();
 </script>
 <!-- /CS-PROTECT -->
-</body></html>
+</body>
+</html>
